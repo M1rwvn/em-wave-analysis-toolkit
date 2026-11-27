@@ -20,13 +20,14 @@ def power_reflectance(R_field: complex) -> float:
 def power_transmittance(t_field: complex, eta1: complex, eta2: complex) -> float:
     """
     Power transmittance |T|^2 for field transmission coefficient t:
-        |T|^2 = (Re(η2)/Re(η1)) * |t|^2
+        T = (Re(1/η2) / Re(1/η1)) * |t|^2
+    which is (η1/η2) * |t|^2 for real impedances. t is the E-field coefficient.
     """
-    re_eta1: float = float(eta1.real)
-    re_eta2: float = float(eta2.real)
-    if re_eta1 == 0.0:
-        raise ValueError("Re(eta1) must be non-zero for power transmittance.")
-    return float((re_eta2 / re_eta1) * (abs(t_field) ** 2))
+    y1: float = float((1.0 / eta1).real)
+    y2: float = float((1.0 / eta2).real)
+    if y1 == 0.0:
+        raise ValueError("Re(1/eta1) must be non-zero for power transmittance.")
+    return float((y2 / y1) * (abs(t_field) ** 2))
 
 
 def transmission_through_thickness(

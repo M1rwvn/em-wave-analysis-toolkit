@@ -1,6 +1,6 @@
 ## EM Wave Tools (Normal Incidence)
 
-Lightweight, production-ready Python utilities for electromagnetic plane-wave calculations at normal incidence between two isotropic media (lossy or lossless). Includes computational tools, plotting utilities, an example, and unit tests.
+Lightweight Python utilities for electromagnetic plane-wave calculations at normal incidence between two isotropic media (lossy or lossless). Includes computational tools, plotting utilities, an example, and unit tests.
 
 ### Installation
 
