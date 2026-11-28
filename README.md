@@ -107,3 +107,11 @@ pytest -q
 - Plotting uses a headless backend and writes PNG files (no GUI).
 
 
+
+## Example output
+
+Produced by actually running [`examples/demo_air_to_copper.py`](examples/demo_air_to_copper.py) (1 GHz plane wave, air to copper):
+
+![A 1 GHz plane wave hitting copper from air at normal incidence: the incident and reflected waves in air are almost equal (99.99% of the power reflects), and the transmitted wave is invisible at this metre scale because the field decays within the 2.09 um skin depth](examples/wave_air_to_copper.png)
+
+The same run prints: |R|^2 = 0.999912, |T|^2 = 8.76e-05, skin depth = 2.09 um.
